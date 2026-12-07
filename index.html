@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grok Builders Mini</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Grok Builders Mini</h1>
+    <p class="sub">Turn a rough idea into a clean Grok Build prompt card.</p>
+
+    <label>Project goal
+      <textarea id="goal" rows="3" placeholder="Build a tiny habit tracker"></textarea>
+    </label>
+
+    <label>Stack
+      <input id="stack" placeholder="HTML, CSS, JavaScript" />
+    </label>
+
+    <label>Constraints
+      <textarea id="constraints" rows="3" placeholder="No backend, mobile friendly, under 200 lines"></textarea>
+    </label>
+
+    <label>Desired output
+      <input id="output" placeholder="Working files plus a short README" />
+    </label>
+
+    <button id="generate">Generate prompt</button>
+
+    <label>Prompt card
+      <textarea id="result" rows="10" readonly></textarea>
+    </label>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
